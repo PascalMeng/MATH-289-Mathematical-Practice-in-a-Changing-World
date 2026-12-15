@@ -102,3 +102,95 @@ Policies 页的政策本身就是教学内容：
 翻译：我们**期望**你用生成式 AI——把它当协作者；但把一切外包给 AI 而不实际参与，违反荣誉准则。这条政策定义了课程的立场：**既不技术恐慌，也不躺平依赖**——协作参与是唯一合法姿势。这本身就是要教（并要求实践）的核心能力。
 
 ---
+# 第二部分：学习主线与 Roadmap
+
+## 主线（一句话）
+
+> **从"不会用"→"会用"→"懂原理"→"懂数学场景的原理"→"算得过账"→ 自己动手做一个项目。**
+
+技术栈视角是一条自底向上的完整链路：
+
+```
+ 工具层        原理层              数学场景层                实践层      输出
+─────────   ─────────────────   ──────────────────────   ─────────   ─────────
+终端/Python  → 深度学习 → LLM架构 → Lean 形式化 / Agents /   → GPU 成本 → 期末项目
+Git/代理      神经网络/优化器      RL for Math               Roofline    (提案→演示)
+                              (第 4~7 周)
+```
+
+三条内在逻辑：
+
+1. **角色递进**：使用者 → 理解者 → 设计者 → 评判者 → 规划者
+2. **信任递进**：AI 能做事 → 但不可全信 → 需要独立验证（Lean）→ 验证本身也要人审 → 审查需要懂 AI
+3. **闭环收口**：所有理论最后落到"能自己跑起来一个 AI 辅助的数学研究小项目"
+
+## 逐周 Roadmap（官网 Schedule）
+
+| 周 | 日期 | 主讲 | 模块 | 内容 | 指定读物 | 课堂材料 |
+|----|------|------|------|------|----------|----------|
+| 1 | 9/23 | Otis | 课程总览 | 定调：数学进步与 AI | Thurston《On proof and progress》；Etingof《Use of AI in mathematical research》 | — |
+| 2 | 9/28, 9/30 | Shurui | **编码基础** | 终端/IDE/服务器、Python、pip/uv、NumPy/PyTorch、Git/GitHub、编码代理、安全、HF Transformers、W&B | MIT《Missing Semester》 | 议程 PDF、WSL 指南、终端/Overleaf 指南 |
+| 3 | 10/5, 10/7 | Otis / Fred | **深度学习** | 神经网络、优化器 | — | ML basics Colab、DL basics Colab |
+| 4 | 10/12, 10/14 | Shurui | **LLM 架构** | Tokenizer、Embedding、Attention+MLP、MoE、Decoder/采样 | — | ⭐ LLM architecture I & II Colab |
+| 5 | 10/19 | Otis | **Lean 基础** | Lean 速成 | — | Lean 幻灯片 + demo.lean |
+| — | 10/21 | — | 停课 | — | — | — |
+| 6 | 10/26 | Fred | **Lean 内核** | 定理证明器如何检查证明 | 《Theorem Proving in Lean 4》《Type Checking in Lean 4》 | 内核幻灯片 + kernel demo.lean |
+|   | 10/28 | Shurui | **Agents** | 上下文工程、代理工程、编码代理（技能/记忆） | Anthropic《Effective context engineering for AI agents》 | Agents 幻灯片 |
+| 7 | 11/2 | Fred | **CoT + RL for Math** | 推理链、RL 训练数学推理 | DeepSeekMath、DeepSeek-R1、DeepSeekMath v2 | RL 幻灯片 |
+|   | 11/4 | Otis | 讨论 | — | — | — |
+| 8 | 11/9 | Henry Bosch | **实用层面** | GPU（内存/FLOPs）、成本估算、Roofline | — | Practical 幻灯片 |
+|   | 11/11 | — | TBD | — | — | — |
+| 9–10 | 11/16, 11/18, 11/30, 12/2 | 全体 | **期末项目展示** | 中期提案 → 最终演示 | — | — |
+
+> 注：Schedule 标注 tentative（会随学期更新）。模块顺序上 Lean（第 5 周）在 Agents/RL（第 6–7 周）之前——形式化是"验证层"，先建立信任基础，再讲推理前沿。
+
+## 各模块知识主线（Syllabus 细目）
+
+1. **编码基础**（第 2 周）：终端/shell/IDE/服务器 → Python、pip/uv 虚拟环境 → NumPy/PyTorch → Git/GitHub → 用编码代理写代码 → 安全 → Hugging Face Transformers → Weights & Biases（Modal）→ 沙箱/权限/配置
+2. **深度学习**：神经网络 → 优化器
+3. **LLM 架构**：Tokenizer → Embedding → Attention + MLP → MoE → Decoder/采样
+4. **CoT 推理 + o1/R1 论文精神**：RL
+5. **Agents**：提示/上下文工程 → 代理工程 → 编码代理（技能、代理记忆）
+6. **形式化/Lean 基础**：Lean 速成 + 内核
+7. **实用层面**：GPU（内存、FLOPs）→ 成本估算（API 花费、GPU 成本、任务级估算）→ Roofline 模型
+
+---
+# 第三部分：自学路线（结合本地已下载资料）
+
+本地 `D:\Math289\` 已有全部可离线获取的课程材料 + 中文翻译。按下表把官方 roadmap 落到本地文件上，即可离线自学：
+
+| 官方周次 | 本地材料（中文版优先） | 状态 |
+|----------|------------------------|------|
+| 第 1 周 |  | ✅ 已下载 |
+| 第 2 周 | | ✅ 有中文翻译 |
+| 第 3 周 | ML/DL basics 两个 Colab | ✅ 已下载  |
+| 第 4 周 | | ✅ 已下载  |
+| 第 5 周 | | ✅ 有中文翻译 |
+| 第 6 周 |  | ✅ 有中文翻译 |
+| 第 7 周 | | ✅ 齐全 |
+| 第 8 周 || ✅ 有中文翻译 |
+| 第 9–10 周 | （自拟期末项目） | — 自定 |
+
+## 建议学习顺序
+
+```
+第 1 步  定位（半天）      读 Thurston + Etingof，想清楚"我为什么要学这套东西"
+第 2 步  地基（1–2 周）    Missing Semester 中文版 → 终端/Git/Python 环境实操
+                          （已熟终端/Git/PyTorch 则快速跳过）
+第 3 步  原理（当前）      llm_lecture_cn.py 跑通啃透（Lecture 1）
+                          → llm_lecture2.ipynb（Lecture 2：训练损失/设计选择）→ 建议同样做成中文 .py
+第 4 步  数学赛道（2–3 周） 03_lean_intro → 04_lean_kernel（动手跑 Lean demo）
+                          + 06_rl_math（DeepSeekMath/R1 三部曲，数学背景者的比较优势区）
+第 5 步  工程补全（1 周）  05_agents + 07_practical（会用代理 + 会算成本）
+第 6 步  闭环（自定）      给自己立一个"期末项目"：
+                          例如用 Lean 形式化自己领域的一个小命题，或用编码代理
+                          复现一个小计算实验——照课程考核方式收尾
+```
+
+## 学法三条（照搬课程哲学）
+
+1. **把 AI 当协作者**：边学边用（就像本套中文文档的翻译过程本身）。但守住底线——外包 ≠ 学习，每个关键概念要自己过手。
+2. **动手跑 Colab**：课程的实操材料就是那几个 notebook（先跑 Setup，再逐格玩 demo，改参数观察变化）。LLM 讲义的 83 个 cell 全是 1–5 行的小实验，改动成本极低。
+3. **以项目收尾**：seminar 式学习没有作业和考试，唯一检验是"能不能做出一个东西"。自学同样适用——不设项目，学完即忘。
+
+---

@@ -161,7 +161,7 @@ Git/代理      神经网络/优化器      RL for Math               Roofline  
 
 | 官方周次 | 本地材料（中文版优先） | 状态 |
 |----------|------------------------|------|
-| 第 1 周 |  | ✅ 已下载 |
+| 第 1 周 | https://github.com/PascalMeng/MATH-289-Mathematical-Practice-in-a-Changing-World/tree/main/one-week  | ✅ 已下载 |
 | 第 2 周 | | ✅ 有中文翻译 |
 | 第 3 周 | ML/DL basics 两个 Colab | ✅ 已下载  |
 | 第 4 周 | | ✅ 已下载  |

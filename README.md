@@ -134,8 +134,8 @@ Git/代理      神经网络/优化器      RL for Math               Roofline  
 | 4 | 10/12, 10/14 | Shurui | **LLM 架构** | Tokenizer、Embedding、Attention+MLP、MoE、Decoder/采样 | — | ⭐ LLM architecture I & II Colab |
 | 5 | 10/19 | Otis | **Lean 基础** | Lean 速成 | — | Lean 幻灯片 + demo.lean |
 | — | 10/21 | — | 停课 | — | — | — |
-| 6 | 10/26 | Fred | **Lean 内核** | 定理证明器如何检查证明 | 《Theorem Proving in Lean 4》《Type Checking in Lean 4》 | 内核幻灯片 + kernel demo.lean |
-|   | 10/28 | Shurui | **Agents** | 上下文工程、代理工程、编码代理（技能/记忆） | Anthropic《Effective context engineering for AI agents》 | Agents 幻灯片 |
+|  | 10/26 | Fred | **Lean 内核** | 定理证明器如何检查证明 | 《Theorem Proving in Lean 4》《Type Checking in Lean 4》 | 内核幻灯片 + kernel demo.lean |
+| 6  | 10/28 | Shurui | **Agents** | 上下文工程、代理工程、编码代理（技能/记忆） | Anthropic《Effective context engineering for AI agents》 | Agents 幻灯片 |
 | 7 | 11/2 | Fred | **CoT + RL for Math** | 推理链、RL 训练数学推理 | DeepSeekMath、DeepSeek-R1、DeepSeekMath v2 | RL 幻灯片 |
 |   | 11/4 | Otis | 讨论 | — | — | — |
 | 8 | 11/9 | Henry Bosch | **实用层面** | GPU（内存/FLOPs）、成本估算、Roofline | — | Practical 幻灯片 |
